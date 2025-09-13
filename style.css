@@ -1,0 +1,17 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap');
+
+:root {
+    --primary-bg: #00f373;
+    --secondary-bg: #ffffff;
+    --accent-color: #007bff;
+    --text-color: #222222;
+    --bacground-color: #121212;
+    --border-color: #cccccc;
+}
+
+body {
+    background-color: var(--primary-bg);
+    color: var(--text-color);
+    font-family: 'Roboto', sans-serif;
+}
